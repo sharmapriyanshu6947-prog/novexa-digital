@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOVEXA DIGITAL</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#070b16;color:white;font-family:Arial}
+header{padding:22px 6%;display:flex;justify-content:space-between;align-items:center;background:#0b1221;position:sticky;top:0}
+.logo{font-size:23px;font-weight:bold;letter-spacing:2px}
+.logo span,h1 span{color:#00e5ff}
+nav a{color:white;text-decoration:none;margin:0 10px;font-size:13px}
+section{padding:75px 7%}
+.hero{padding-top:110px;padding-bottom:110px;background:radial-gradient(circle at 80% 20%,#123d53,#070b16 60%)}
+.tag{color:#00e5ff;letter-spacing:3px;font-size:12px}
+h1{font-size:clamp(45px,8vw,80px);margin:25px 0}
+p{color:#aab4c8;line-height:1.8}
+.btn{display:inline-block;background:#00e5ff;color:#07111b;padding:14px 22px;border:0;border-radius:6px;font-weight:bold;text-decoration:none;cursor:pointer;margin-top:22px}
+h2{font-size:34px;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card{background:#101a2e;border:1px solid #26354e;padding:28px;border-radius:12px}
+.card h3{color:#00e5ff;margin-bottom:15px}
+.card p{font-size:14px}
+.price{font-size:36px;font-weight:bold;margin:20px 0}
+.card ul{padding-left:20px;color:#b8c5d9;line-height:2}
+.featured{border-color:#00e5ff}
+.contact{text-align:center;background:#0c1728}
+footer{text-align:center;padding:35px;color:#aab4c8;border-top:1px solid #26354e}
+@media(max-width:650px){
+header{padding:18px 4%}
+.logo{font-size:17px}
+nav a{font-size:10px;margin:0 3px}
+.grid{grid-template-columns:1fr}
+section{padding:55px 6%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">NOVEXA<span>.</span></div>
+<nav>
+<a href="#home">HOME</a>
+<a href="#services">SERVICES</a>
+<a href="#pricing">PRICING</a>
+<a href="#contact">CONTACT</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div class="tag">✦ NEXT GENERATION DIGITAL AGENCY</div>
+<h1>WE BUILD<br><span>DIGITAL FUTURES.</span></h1>
+<p>We help businesses grow with AI video advertisements, professional websites and creative digital branding.</p>
+<a href="#services" class="btn">EXPLORE SERVICES ↗</a>
+</section>
+
+<section id="services">
+<h2>OUR SERVICES</h2>
+<div class="grid">
+<div class="card"><h3>AI VIDEO ADS</h3><p>Creative promotional videos for businesses.</p></div>
+<div class="card"><h3>WEB DESIGN</h3><p>Modern and responsive business websites.</p></div>
+<div class="card"><h3>BRANDING</h3><p>Professional posters and banners.</p></div>
+<div class="card"><h3>SOCIAL MEDIA</h3><p>Creative social media content.</p></div>
+</div>
+</section>
+
+<section id="pricing">
+<h2>OUR PACKAGES</h2>
+<p>Choose your business growth package.</p><br>
+
+<div class="grid">
+
+<div class="card">
+<h3>STARTER</h3>
+<div class="price">₹999</div>
+<ul>
+<li>5 Social Media Posters</li>
+<li>Basic Branding</li>
+<li>1 Revision</li>
+</ul>
+<button class="btn" onclick="order('STARTER',999)">ORDER NOW ↗</button>
+</div>
+
+<div class="card featured">
+<h3>GROWTH</h3>
+<div class="price">₹1,999</div>
+<ul>
+<li>5 Social Media Posters</li>
+<li>2 Promotional Videos</li>
+<li>2 Revisions</li>
+</ul>
+<button class="btn" onclick="order('GROWTH',1999)">ORDER NOW ↗</button>
+</div>
+
+<div class="card">
+<h3>PREMIUM</h3>
+<div class="price">₹4,999</div>
+<ul>
+<li>Business Website</li>
+<li>Branding Package</li>
+<li>Promotional Content</li>
+</ul>
+<button class="btn" onclick="order('PREMIUM',4999)">ORDER NOW ↗</button>
+</div>
+
+</div>
+</section>
+
+<section class="contact" id="contact">
+<h2>LET'S BUILD SOMETHING GREAT.</h2>
+<p>Have a project? Contact our team directly on WhatsApp.</p>
+<button class="btn" onclick="order('GENERAL ENQUIRY','Not selected')">CONTACT US ↗</button>
+</section>
+
+<footer>
+<h3>NOVEXA DIGITAL.</h3>
+<p>WE BUILD. WE CREATE. WE GROW.</p>
+<p>WhatsApp: +91 9935812591</p>
+<p>© 2026 NOVEXA DIGITAL</p>
+</footer>
+
+<script>
+function order(packageName,price){
+
+const phone="919935812591";
+
+const message=
+"Hello NOVEXA DIGITAL!%0A%0A"+
+"New Customer Enquiry%0A"+
+"Package: "+packageName+"%0A"+
+"Price: "+(typeof price==="number"?"₹"+price:price)+"%0A"+
+"Please share more details.%0A%0A"+
+"Thank you!";
+
+window.open("https://wa.me/"+phone+"?text="+message,"_blank");
+
+}
+</script>
+
+</body>
+  </html>
